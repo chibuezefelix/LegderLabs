@@ -11,8 +11,8 @@ func TestCount(t *testing.T) {
 	if err != nil {
 		t.Fatalf("Count returned error:%v", err)
 	}
-	// want := Counts{Lines: 2, Words: 7, Bytes: 37}
-	want := Counts{Lines: 2, Words: 5, Bytes: 22}
+	want := Counts{Lines: 2, Words: 7, Bytes: 37}
+	// want := Counts{Lines: 2, Words: 5, Bytes: 22}
 	if got != want {
 		t.Errorf("Count() =%v, want %+v", got, want)
 	}
