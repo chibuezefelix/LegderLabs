@@ -20,7 +20,7 @@ func New(id, owner, currency string) Account {
 	return Account{ID: id, Owner: owner, Balance: money.New(0, currency)}
 }
 
-func (a *Account) Deposit(m money.Money) error {
+func (a Account) Deposit(m money.Money) error {
 	if m.Amount <= 0 {
 		return fmt.Errorf(" account %s must have a positive value %v", a.ID, m)
 	}
